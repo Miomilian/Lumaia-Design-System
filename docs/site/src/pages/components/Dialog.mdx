@@ -1,0 +1,38 @@
+export const meta = {
+  title: 'Dialog'
+};
+
+import React, { useState } from 'react';
+import { Dialog, Button } from '@lumaia/ui';
+
+# Dialog
+
+Dialogs capture the user’s attention and require an action to dismiss. Use dialogs sparingly for critical tasks or confirmations.
+
+{/* example */}
+{(() => {
+  const Example = () => {
+    const [open, setOpen] = useState(false);
+    return (
+      <>
+        <Button onClick={() => setOpen(true)}>Open dialog</Button>
+        <Dialog open={open} onClose={() => setOpen(false)} title="Dialog">
+          <p>This is a simple dialog example.</p>
+        </Dialog>
+      </>
+    );
+  };
+  return <Example />;
+})()}
+
+````tsx
+import { Dialog, Button } from '@lumaia/ui';
+import { useState } from 'react';
+
+const [open, setOpen] = useState(false);
+
+<Button onClick={() => setOpen(true)}>Open dialog</Button>
+<Dialog open={open} onClose={() => setOpen(false)} title="Dialog">
+  <p>This is a simple dialog example.</p>
+</Dialog>
+````

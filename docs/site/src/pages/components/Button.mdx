@@ -1,0 +1,21 @@
+export const meta = {
+  title: 'Button'
+};
+
+import { Button } from '@lumaia/ui';
+
+# Button
+
+Buttons trigger actions. Use the `Button` component for primary and secondary actions. The component supports `primary` and `secondary` variants and accepts all native button attributes.
+
+{/* example */}
+<div className="flex gap-4 mt-4">
+  <Button onClick={() => alert('Clicked!')}>Primary</Button>
+</div>
+
+````tsx
+import { Button } from '@lumaia/ui';
+
+<Button onClick={() => alert('Clicked!')}>Primary</Button>
+<Button variant="secondary">Secondary</Button>
+````

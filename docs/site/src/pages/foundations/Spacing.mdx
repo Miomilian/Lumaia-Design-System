@@ -1,0 +1,18 @@
+export const meta = {
+  title: 'Spacing'
+};
+
+# Spacing
+
+Consistent spacing ensures visual rhythm. Lumaia defines a spacing scale as numeric steps (`0`, `1`, `2`, `3`, `4`, `6`, `8`, `10`, `12`) mapped to pixel values in `design/tokens.json`.
+
+Use these values via Tailwind’s spacing utilities (`p-4`, `mt-6`, etc.) or reference the variables directly:
+
+```css
+.container {
+  padding: var(--space-4);
+  margin-top: var(--space-6);
+}
+```
+
+When designing components, stick to these increments for padding, margins and gaps.

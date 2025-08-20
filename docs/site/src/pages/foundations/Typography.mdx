@@ -1,0 +1,27 @@
+export const meta = {
+  title: 'Typography'
+};
+
+# Typography
+
+Typography provides structure and hierarchy. Lumaia uses a simple, scalable type system defined in `design/tokens.json`. Each style has a family, size, line height, tracking and weight. For example:
+
+| Style | Size | Line | Weight |
+| --- | --- | --- | --- |
+| `display/large` | 60px | 68px | 600 |
+| `title/medium` | 20px | 28px | 600 |
+| `body/medium` | 16px | 24px | 400 |
+
+Use Tailwind’s typography utilities or custom CSS variables to apply these tokens. For example:
+
+```tsx
+import { Button } from '@lumaia/ui';
+
+export default function Example() {
+  return (
+    <h1 className="text-[60px] leading-[68px] font-semibold">Display Large</h1>
+  );
+}
+```
+
+In future releases the component library will expose these styles as classes (e.g. `typo-display-lg`).

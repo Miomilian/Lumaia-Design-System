@@ -1,0 +1,35 @@
+export const meta = { title: 'ADR Process' };
+
+# ADR Process
+
+Architecture Decision Records (ADRs) capture the context and rationale behind significant technical or architectural decisions. They help current and future contributors understand why certain choices were made and how they affect the design system.
+
+## When to write an ADR
+
+Write an ADR whenever you introduce or change a major element of the system. Examples include adopting a new framework or library, changing the design token structure, altering the build pipeline, deprecating a component, or making decisions that could affect many components.
+
+## Format
+
+Store ADRs under `docs/architecture/` using the filename pattern `adr-XXX-title.md`. Each ADR should follow this structure:
+
+* **Context** – Describe the problem or situation that led to the decision. Provide necessary background and constraints.
+* **Decision** – State the decision that was made. Explain what will be done and why.
+* **Options** – Outline the alternative solutions considered, including pros and cons.
+* **Consequences** – List the consequences of the decision, including positive outcomes, potential risks, and any follow‑up actions.
+* **Status** – Set the status to `Proposed`, `Accepted`, `Superseded` or `Deprecated`.
+
+You can use the ADR template provided in `docs/architecture/ADR_TEMPLATE.md` when writing new records.
+
+## Workflow
+
+1. Open an issue proposing an ADR and gather input from design, engineering and accessibility stakeholders.
+2. Draft the ADR in a branch, filling out the context, decision, options and consequences sections.
+3. Submit a pull request with the ADR for review. Discuss and refine the document until consensus is reached.
+4. Once agreed, merge the ADR into the `docs/architecture/` folder. Reference the ADR number in related documentation and pull requests.
+5. Update the ADR’s status when it is superseded or deprecated by a subsequent decision.
+
+## Searchability
+
+Maintain an index of ADRs in `docs/architecture/README.md`. Link to relevant ADRs from component or pattern pages when the decision affects them. This ensures that context is readily available to contributors.
+
+Following the ADR process fosters transparency and makes technical decisions easier to understand, review and evolve over time.

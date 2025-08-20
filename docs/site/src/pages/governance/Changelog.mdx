@@ -1,0 +1,19 @@
+export const meta = { title: 'Changelog' };
+
+# Changelog
+
+We follow [semantic versioning](https://semver.org/) to communicate the nature of changes. The version number is structured as `MAJOR.MINOR.PATCH`.
+
+## Release types
+
+* **Major (X.0.0)** – incompatible API changes or removals that require migration. A major release includes migration guides and deprecation notices.
+* **Minor (0.Y.0)** – backwards‑compatible additions or improvements, such as new components, patterns or tokens.
+* **Patch (0.0.Z)** – backwards‑compatible bug fixes or performance enhancements.
+
+## Entries
+
+Each pull request must include a changelog entry summarizing the change. Use [Conventional Commits](https://www.conventionalcommits.org/) to format commit messages (for example, `feat(button): add icon support` or `fix(textfield): correct focus ring`). Breaking changes should include a `BREAKING CHANGE:` section describing migration steps.
+
+The changelog is automatically generated from commit messages and published to `CHANGELOG.md` at the root of the repository. Versioned documentation pages also include release notes summarizing notable changes.
+
+Keeping a clear changelog helps users upgrade confidently and understand how the design system evolves over time.

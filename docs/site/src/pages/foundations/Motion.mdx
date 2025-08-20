@@ -1,0 +1,17 @@
+export const meta = {
+  title: 'Motion'
+};
+
+# Motion
+
+Motion brings feedback and delight. Lumaia defines easing curves and durations for transitions in `design/tokens.json` under the `motion` group. Example easings include `standard` and `emph`, and durations such as `fast`, `base` and `slow`.
+
+Use these tokens in CSS transitions and animations. Example:
+
+```css
+.fade-in {
+  transition: opacity var(--motion-duration-base) var(--motion-easing-standard);
+}
+```
+
+Respect user preferences by disabling non‑essential animations when the `prefers-reduced-motion` media query is active.

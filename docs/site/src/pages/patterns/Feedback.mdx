@@ -1,0 +1,30 @@
+export const meta = { title: 'Feedback' };
+
+# Feedback
+
+Feedback patterns communicate status changes and provide guidance to users through notifications. Deliver messages that are relevant, timely and informative【162952119217899†L192-L204】. Avoid sending too many or overly disruptive notifications, as this creates frustration and alert fatigue【162952119217899†L270-L276】.
+
+## Principles
+
+* **Relevant** – Notifications should relate to the user’s goals and appear in the context of what they are doing【162952119217899†L199-L202】.
+* **Timely** – Keep users up to date with prompt notifications and surface critical messages immediately【162952119217899†L202-L204】.
+* **Informative** – Provide enough context and clear next steps so users understand and can act on the notification【162952119217899†L204-L205】.
+
+## Status and type
+
+Each notification combines a status and a type. Status conveys the tone of the message (informational, success, warning, or error)【162952119217899†L217-L223】. Types control how disruptive a notification is: inline, toast, actionable, callout, banner, notification panel, or modal【162952119217899†L224-L233】. Choose the combination that fits the context—inline for lightweight, contextual feedback, toasts for brief non‑blocking messages, modals for critical, blocking information, and so on.
+
+## Task‑generated vs. system‑generated
+
+Use **task‑generated notifications** to give immediate feedback in response to a user’s action, such as confirming a form submission or highlighting an error during file upload【162952119217899†L244-L256】. Place these near the region where the user is working.【162952119217899†L244-L249】
+
+Use **system‑generated notifications** for background events like network loss, maintenance, or completion of long‑running tasks【162952119217899†L259-L268】. Surface these in a way that does not interrupt the user’s current task.
+
+## Best practices
+
+* **Contextual placement** – Place inline notifications near the relevant content; in forms, they can appear at the top or bottom of the form. Keep messages under two lines and do not cover other content【162952119217899†L344-L349】.
+* **Actions** – Provide clear next steps or actions when appropriate. For toast notifications, use action buttons or links if the user needs to respond【162952119217899†L310-L327】.
+* **Color and icons** – Use colors and icons consistent with the notification status (blue for information, green for success, yellow for warning, red for error)【162952119217899†L279-L299】.
+* **Persistence** – Decide how long notifications persist: inline notifications remain until resolved; toasts disappear automatically unless they include actions; banners and panels persist until dismissed【162952119217899†L302-L327】.
+
+Use notifications sparingly and design them to support the user’s goals without overwhelming or distracting them.

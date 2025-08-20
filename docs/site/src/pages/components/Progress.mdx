@@ -1,0 +1,34 @@
+export const meta = {
+  title: 'Progress'
+};
+
+import React, { useState } from 'react';
+import { ProgressBar, Button } from '@lumaia/ui';
+
+# Progress
+
+The Progress Bar communicates ongoing operations. Provide a value between `0` and `100` to indicate completion.
+
+{/* example */}
+{(() => {
+  const Example = () => {
+    const [value, setValue] = useState(40);
+    return (
+      <div className="space-y-4 mt-4 max-w-sm">
+        <ProgressBar value={value} />
+        <Button onClick={() => setValue((v) => (v + 10) % 110)}>Increase</Button>
+      </div>
+    );
+  };
+  return <Example />;
+})()}
+
+````tsx
+import { ProgressBar, Button } from '@lumaia/ui';
+import { useState } from 'react';
+
+const [value, setValue] = useState(40);
+
+<ProgressBar value={value} />
+<Button onClick={() => setValue((v) => (v + 10) % 110)}>Increase</Button>
+````

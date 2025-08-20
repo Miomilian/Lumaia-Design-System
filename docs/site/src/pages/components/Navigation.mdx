@@ -1,0 +1,40 @@
+export const meta = {
+  title: 'Navigation'
+};
+
+import React, { useState } from 'react';
+import { NavigationBar } from '@lumaia/ui';
+
+# Navigation
+
+Navigation Bars provide quick access to core destinations in your product. The `NavigationBar` accepts a list of items and highlights the selected one.
+
+{/* example */}
+{(() => {
+  const Example = () => {
+    const [selected, setSelected] = useState(0);
+    const items = [
+      { label: 'Home', onClick: () => setSelected(0) },
+      { label: 'Profile', onClick: () => setSelected(1) },
+      { label: 'Settings', onClick: () => setSelected(2) }
+    ];
+    return (
+      <NavigationBar items={items.map((item, i) => ({ ...item, selected: selected === i }))} />
+    );
+  };
+  return <Example />;
+})()}
+
+````tsx
+import { NavigationBar } from '@lumaia/ui';
+import { useState } from 'react';
+
+const [selected, setSelected] = useState(0);
+const items = [
+  { label: 'Home', onClick: () => setSelected(0) },
+  { label: 'Profile', onClick: () => setSelected(1) },
+  { label: 'Settings', onClick: () => setSelected(2) }
+];
+
+<NavigationBar items={items.map((item, i) => ({ ...item, selected: selected === i }))} />
+````

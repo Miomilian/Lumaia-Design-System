@@ -1,0 +1,39 @@
+export const meta = { title: 'Quality Gates' };
+
+# Quality Gates
+
+To deliver reliable and accessible components, every change to the design system must meet our quality gates. These gates run in continuous integration (CI) and must pass before a pull request can be merged.
+
+## Type safety
+
+All code is written in TypeScript with `strict` mode enabled. Avoid `any` in shipped code. Use generics and proper typing to convey intent and ensure compile‑time safety.
+
+## Linting & formatting
+
+The repository uses ESLint (flat config) and Prettier. Code must pass `npm run lint` and `npm run format`. Lint rules enforce best practices for React, accessibility and performance.
+
+## Tests & coverage
+
+Provide unit tests for logic and critical UI states using Vitest and Testing Library. Maintain adequate test coverage to catch regressions early. End‑to‑end tests using Playwright should cover core flows. All examples in MDX pages should pass automated accessibility tests using axe. Run `npm run test` and `npm run e2e` locally before opening a PR.
+
+## Accessibility
+
+Components and patterns must meet WCAG 2.2 AA. Ensure sufficient color contrast in all states, visible focus indicators, correct ARIA roles and labels, keyboard navigation and support for assistive technologies. Test your work with keyboard and screen reader. Provide dark mode and responsive behavior.
+
+## Performance
+
+Aim for fast, lightweight components. Keep bundle sizes within set budgets (documented in our performance policy). Use tree‑shaking, lazy loading and virtualized lists when appropriate. Avoid blocking the main thread or creating layout thrash.
+
+## Design tokens
+
+Use the design tokens defined in `design/tokens.json` for color, spacing, typography, radius, elevation and motion. Don’t hard‑code values in components. If you need new tokens, propose them through the token workflow.
+
+## Documentation & examples
+
+Every component, foundation and pattern must have a corresponding MDX page following our page template. Include an overview, anatomy, behavior, variants, theming, motion, specs, accessibility guidance, token & API tables, code examples, do/don’t, and related links. Examples should be interactive and accessible.
+
+## Changelog
+
+Each merge must include an entry in the changelog (see Changelog page). Use semantic versioning and note features, fixes and breaking changes. Breaking changes must include migration guidance.
+
+By adhering to these gates, we maintain a high bar for quality and ensure our design system is trustworthy and robust.

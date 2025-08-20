@@ -1,0 +1,34 @@
+export const meta = {
+  title: 'Snackbar'
+};
+
+import React, { useState } from 'react';
+import { Snackbar, Button } from '@lumaia/ui';
+
+# Snackbar
+
+Snackbars provide brief messages about a process at the bottom of the screen. They disappear automatically after a short period.
+
+{/* example */}
+{(() => {
+  const Example = () => {
+    const [open, setOpen] = useState(false);
+    return (
+      <>
+        <Button onClick={() => setOpen(true)}>Show message</Button>
+        <Snackbar open={open} message="Item saved" onClose={() => setOpen(false)} />
+      </>
+    );
+  };
+  return <Example />;
+})()}
+
+````tsx
+import { Snackbar, Button } from '@lumaia/ui';
+import { useState } from 'react';
+
+const [open, setOpen] = useState(false);
+
+<Button onClick={() => setOpen(true)}>Show message</Button>
+<Snackbar open={open} message="Item saved" onClose={() => setOpen(false)} />
+````

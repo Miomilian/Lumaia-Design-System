@@ -1,0 +1,15 @@
+export const meta = {
+  title: 'Elevation'
+};
+
+# Elevation
+
+Elevation conveys hierarchy by casting shadows. Lumaia defines elevation levels (`0`, `1`, `2`) in `design/tokens.json`. Apply them using box‑shadow values:
+
+```css
+.modal {
+  box-shadow: var(--elevation-2);
+}
+```
+
+Use higher elevations for floating surfaces like dialogs and lower elevations for cards and list items.

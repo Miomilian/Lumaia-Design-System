@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Design Tokens Schema",
+  "description": "A simplified schema used to validate the Lumaia design tokens JSON file.",
+  "type": "object",
+  "properties": {
+    "color": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "role": { "type": "string" },
+          "light": { "type": "string" },
+          "dark": { "type": "string" }
+        },
+        "required": ["role", "light", "dark"]
+      }
+    },
+    "typography": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "family": { "type": "string" },
+          "size": { "type": "number" },
+          "line": { "type": "number" },
+          "tracking": { "type": "number" },
+          "weight": { "type": "number" }
+        },
+        "required": ["family", "size", "line", "tracking", "weight"]
+      }
+    }
+  },
+  "additionalProperties": true
+}

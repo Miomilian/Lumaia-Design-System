@@ -1,0 +1,29 @@
+/* Import the generated CSS custom properties from the design tokens. */
+@import '../../../packages/tokens/css/variables.css';
+
+/*
+ * Define theme-level variables that reference light and dark variants. These
+ * variables are updated when the `dark` class is present on the html element.
+ */
+:root {
+  --color-primary: var(--color-primary-light);
+  --color-on-primary: var(--color-on-primary-light);
+  --color-surface: var(--color-surface-light);
+  --color-error: var(--color-error-light);
+}
+
+html.dark {
+  --color-primary: var(--color-primary-dark);
+  --color-on-primary: var(--color-on-primary-dark);
+  --color-surface: var(--color-surface-dark);
+  --color-error: var(--color-error-dark);
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Global styles for the documentation site. Extend or customise these
+ * styles as the system evolves.
+ */

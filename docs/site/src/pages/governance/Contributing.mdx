@@ -1,0 +1,15 @@
+export const meta = { title: 'Contributing' };
+
+# Contributing
+
+Our design system thrives when designers, engineers and writers contribute to it. To keep quality high and changes transparent, follow this workflow:
+
+1. **Open an issue** – Describe the problem or your proposed addition. Explain the use case and provide any relevant context or examples.
+2. **Discuss the solution** – Before coding, collaborate with maintainers and stakeholders. Share design mocks, prototypes or API proposals to ensure alignment with our principles.
+3. **Fork and branch** – Create a feature branch from the development branch. Name branches and commits using [Conventional Commits](https://www.conventionalcommits.org/) (for example, `feat/button-variant`).
+4. **Develop** – Implement your change using TypeScript strict mode; avoid `any` in shipped code. Use design tokens via Tailwind (no hard‑coded values). Write accessible markup and implement keyboard and screen‑reader support. Run linters (`npm run lint`), formatters (`npm run format`), unit tests (`npm run test`), e2e tests (`npm run e2e`), and build tokens (`npm run tokens:build`). Update or create MDX documentation following our page template, including examples and token/API tables.
+5. **Open a Pull Request** – Push your branch and open a PR against the main development branch. Fill out the PR template, link to the issue, and request reviews from design, accessibility and code owners. Include a brief summary of your change and any migration steps.
+6. **Review & Iterate** – The maintainers will review your design, code, documentation, accessibility and performance. Respond to feedback and iterate until all quality gates pass.
+7. **Merge & Acknowledge** – Once approved, the PR will be squashed and merged. Add a changelog entry summarizing your change (see Changelog page). Your contribution will be acknowledged in the release notes.
+
+We expect all contributors to follow our Code of Conduct, fostering a safe and respectful environment. Thank you for helping us build a world‑class design system!
